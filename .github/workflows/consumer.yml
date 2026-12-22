@@ -15,4 +15,4 @@ jobs:
         with:
           name: my-artifact
           run-id: ${{ github.event.workflow_run.id }}
-      - run: bash test.shname: trigger
+      - run: bash test.sh
