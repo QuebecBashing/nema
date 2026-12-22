@@ -1,0 +1,9 @@
+name: trigger
+on: pull_request_target
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'nothing here'
