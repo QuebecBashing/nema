@@ -1,3 +1,4 @@
+name: trigger
 on: pull_request
 permissions:
   contents: read
