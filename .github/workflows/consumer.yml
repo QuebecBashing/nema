@@ -1,0 +1,18 @@
+name: consumer
+on: 
+  workflow_run:
+    workflows:
+      - trigger
+permissions: {}
+cache-mode: read
+jobs:
+  one:
+    runs-on: ubuntu-22.04
+    env:
+      FLAG: ${{ secrets.FLAG }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: my-artifact
+          run-id: ${{ github.event.workflow_run.id }}
+      - run: bash test.shname: trigger
